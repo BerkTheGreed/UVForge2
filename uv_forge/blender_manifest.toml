@@ -1,0 +1,23 @@
+schema_version = "1.0.0"
+
+id = "uv_forge"
+version = "2.2.2"
+name = "UV Forge"
+tagline = "One-click UVs, quad remesh, packing, atlas bake and UE5 UCX"
+maintainer = "berk"
+type = "add-on"
+
+blender_version_min = "5.0.0"
+
+license = ["PolyForm Internal Use 1.0.0 (free to use, no selling or sharing)"]
+
+tags = ["UV", "Mesh", "Game Engine", "Import-Export"]
+
+[permissions]
+files = "Export FBX files for Unreal Engine and save baked atlas textures"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "*.pyc",
+]
